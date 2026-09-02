@@ -63,7 +63,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "dashy_pcb.kicad_prl",
+    "filename": "dashyMainBoard.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
