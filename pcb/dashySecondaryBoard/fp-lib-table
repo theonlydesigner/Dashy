@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "Library") (type "KiCad") (uri "/home/theonlydesigner/Code/Dashy/pcb/assets/library/library.pretty") (options "") (descr ""))
-)
