@@ -1,0 +1,1 @@
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="4da5", TAG+="systemd", ENV{SYSTEMD_WANTS}="dashy-driver@%k.service"
